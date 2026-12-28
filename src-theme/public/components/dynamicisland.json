@@ -1,0 +1,64 @@
+{
+  "name": "DynamicIsland",
+  "description": "Compact pill styled after the Opai theme, expands into a toggle notice.",
+  "enabled": true,
+  "singleton": true,
+  "alignment": {
+    "horizontalAlignment": "CenterTranslated",
+    "horizontalOffset": 0,
+    "verticalAlignment": "Top",
+    "verticalOffset": 6
+  },
+  "values": [
+    {
+      "type": "INT",
+      "name": "CollapsedWidth",
+      "value": 116,
+      "range": {
+        "min": 60,
+        "max": 240
+      },
+      "suffix": "px"
+    },
+    {
+      "type": "INT",
+      "name": "CollapsedHeight",
+      "value": 23,
+      "range": {
+        "min": 16,
+        "max": 48
+      },
+      "suffix": "px"
+    },
+    {
+      "type": "INT",
+      "name": "ExpandedWidth",
+      "value": 210,
+      "range": {
+        "min": 120,
+        "max": 380
+      },
+      "suffix": "px"
+    },
+    {
+      "type": "INT",
+      "name": "ExpandedHeight",
+      "value": 36,
+      "range": {
+        "min": 24,
+        "max": 80
+      },
+      "suffix": "px"
+    },
+    {
+      "type": "INT",
+      "name": "StayTime",
+      "value": 3000,
+      "range": {
+        "min": 600,
+        "max": 8000
+      },
+      "suffix": "ms"
+    }
+  ]
+}

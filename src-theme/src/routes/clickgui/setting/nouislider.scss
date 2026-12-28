@@ -1,0 +1,28 @@
+
+.noUi-handle {
+    background-color: var(--clickgui-slider-handle-color);
+    box-shadow: unset;
+    border: none;
+    border-radius: 50%;
+    height: 10px !important;
+    width: 10px !important;
+    transform: translate(-4px, 1px);
+}
+
+.noUi-handle::after,
+.noUi-handle::before {
+    display: none;
+}
+
+.noUi-target {
+    margin: 2px 0;
+    height: 3px;
+    border: none;
+    border-radius: 2px;
+    background-color: var(--clickgui-slider-track-color);
+    box-shadow: unset;
+}
+
+.noUi-connect {
+    background-color: var(--clickgui-slider-fill-color);
+}

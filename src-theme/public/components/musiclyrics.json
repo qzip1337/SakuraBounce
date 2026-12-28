@@ -1,0 +1,12 @@
+{
+  "name": "MusicLyrics",
+  "description": "Shows the currently playing NetEase Cloud Music lyric line.",
+  "enabled": true,
+  "singleton": true,
+  "alignment": {
+    "horizontalAlignment": "CenterTranslated",
+    "horizontalOffset": 0,
+    "verticalAlignment": "Bottom",
+    "verticalOffset": 80
+  }
+}
